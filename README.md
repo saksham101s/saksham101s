@@ -5,7 +5,7 @@
 I build production-style web apps with AI at the core, and I like going deep on the systems underneath: retrieval pipelines, sharding, failover and observability.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saksham-upreti-15539b288)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sakshamupreti101@email.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sakshamupreti101@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=netlify&logoColor=white)](https://saksham101portfolio.netlify.app/)
 
 ---
@@ -82,4 +82,4 @@ Data Structures · Algorithms · Databases · Operating Systems · Machine Learn
 
 I'm looking for **software engineering roles and internships** (graduating 2027), and I'm happy to chat about AI products, RAG systems or distributed systems.
 
-📫 [LinkedIn](https://linkedin.com/in/saksham-upreti-15539b288) · ✉️ sakshamupreti101@email.com
+📫 [LinkedIn](https://linkedin.com/in/saksham-upreti-15539b288) · ✉️ sakshamupreti101@gmail.com
