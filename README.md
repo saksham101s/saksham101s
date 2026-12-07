@@ -23,7 +23,7 @@ I build production-style web apps with AI at the core, and I like going deep on 
 
 - 🔍 **Argus**: an AI code reviewer for GitHub pull requests, live and reviewing real PRs ([try the demo](https://argus-sooty-eight.vercel.app/demo))
 - 🧵 **Distributed RAG System**: a sharded retrieval pipeline with failover and tracing
-- 📄 **DocuMind**: chat with your PDFs, now adding Contextual Retrieval
+- 📄 **DocuMind**: chat with your documents, where every answer cites the page it came from ([try the demo](https://documind-chi-peach.vercel.app/demo))
 
 ---
 
@@ -47,13 +47,14 @@ A horizontally-sharded retrieval-augmented generation pipeline.
 - **Scatter-gather coordinator over gRPC** that queries all shards concurrently, merges ranked results and tolerates partial shard failures via timeouts
 - **Shard replication, health-check failover, Redis caching** and **end-to-end OpenTelemetry tracing**
 
-### 📄 [DocuMind](https://github.com/saksham101s/DOCUMIND)
-*Next.js (App Router) · TypeScript · PostgreSQL/pgvector · Voyage AI · Anthropic API · Clerk · Supabase*
+### 📄 DocuMind · [Live site](https://documind-chi-peach.vercel.app) · [Demo](https://documind-chi-peach.vercel.app/demo) · [Code](https://github.com/saksham101s/DOCUMIND)
+*Next.js 16 · TypeScript · Postgres + pgvector · Voyage AI · OpenRouter · Clerk · Supabase · Vercel*
 
-A full-stack AI document-chat app: upload a PDF and ask questions grounded in its content.
-- Complete RAG pipeline: chunking → Voyage AI embeddings → pgvector retrieval → grounded generation with the Anthropic API
-- Auth with Clerk, file storage with Supabase Storage, custom Tailwind CSS design system
-- Now adding **Contextual Retrieval with prompt caching** to improve accuracy beyond standard chunk-based RAG
+Chat with your PDFs, Word files and notes, where **every answer cites the passage it came from**: click a citation and the reader scrolls to it and highlights it.
+- **Hybrid retrieval**: pgvector + Postgres full-text search fused with reciprocal rank fusion, then reranked, because pure vector search missed exact codes and numbers
+- **Workspaces and library chat**: ask one document, a whole workspace or everything; follow-ups are rewritten into standalone queries
+- **OCR for scanned PDFs**, page citations for PDFs and section citations for Word files, background indexing with live status and retry
+- Runs on **free models**; ownership checks on every route, private storage with signed URLs; 68 tests plus a live retrieval eval
 
 ---
 
