@@ -22,7 +22,7 @@ I build production-style web apps with AI at the core, and I like going deep on 
 ## 🚀 What I'm building now
 
 - 🔍 **Argus**: an AI code reviewer for GitHub pull requests, live and reviewing real PRs ([try the demo](https://argus-sooty-eight.vercel.app/demo))
-- 🧵 **Distributed RAG System**: a sharded retrieval pipeline with failover and tracing
+- 🧵 **Distributed RAG System**: a sharded retrieval pipeline that keeps answering when a shard dies ([try the demo](https://distributed-rag.onrender.com/app/demo))
 - 📄 **DocuMind**: chat with your documents, where every answer cites the page it came from ([try the demo](https://documind-chi-peach.vercel.app/demo))
 
 ---
@@ -39,7 +39,7 @@ A GitHub App that reviews every pull request with **context from the whole repos
 - **Measured**: an eval set of planted bugs and clean traps; with context, a free model caught 8/8 bugs (3/3 cross-file) vs 7/8 from the diff alone
 - Dashboard with findings drawn inside their diff, per-repository settings, `/argus why?` answers in the PR, and any model from one setting
 
-### 🧵 [Distributed RAG System](https://github.com/saksham101s/Distributed-rag-system)
+### 🧵 Distributed RAG System · [Live site](https://distributed-rag.onrender.com) · [Demo](https://distributed-rag.onrender.com/app/demo) · [Code](https://github.com/saksham101s/Distributed-rag-system)
 *Python · FastAPI · gRPC · FAISS · Redis · PostgreSQL · Docker · OpenTelemetry*
 
 A horizontally-sharded retrieval-augmented generation pipeline.
